@@ -85,6 +85,17 @@
 #define E1_STEP_PIN                         PA6
 #define E1_DIR_PIN                          PA1
 
+#if ENABLED(TMC_SOFTWARE_SERIAL)
+  #define X_SERIAL_TX_PIN   PE4
+  #define X_SERIAL_RX_PIN   PE4
+  #define Y_SERIAL_TX_PIN   PE1
+  #define Y_SERIAL_RX_PIN   PE1
+  #define Z_SERIAL_TX_PIN   PB8
+  #define Z_SERIAL_RX_PIN   PB8
+  #define E0_SERIAL_TX_PIN  PB3
+  #define E0_SERIAL_RX_PIN  PB3
+#endif
+
 //
 // Temperature Sensors
 //
